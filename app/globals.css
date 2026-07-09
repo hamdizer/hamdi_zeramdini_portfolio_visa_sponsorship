@@ -439,15 +439,181 @@ footer {
 .reveal.in { opacity: 1; transform: none; }
 
 @media (max-width: 960px) {
-  .hero { grid-template-columns: 1fr; }
-  .hero-right { border-top: 1px solid var(--rule); }
-  section { padding: 4rem 1.5rem; }
-  nav { padding: 0.9rem 1.5rem; }
-  .nav-links { display: none; }
-  .reloc-wrap { grid-template-columns: 1fr; }
-  .contact-grid { grid-template-columns: 1fr; }
-  .skills-2col { grid-template-columns: 1fr; }
-  .tl-item { grid-template-columns: 1fr; }
-  .tl-line { display: none; }
-  .tl-date { text-align: left; }
+  .hero {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+  .hero-left {
+    padding: 3rem 1.5rem 2.5rem 1.5rem;
+    border-right: none;
+  }
+  .hero-right {
+    border-top: 1px solid var(--rule);
+    padding: 2rem 1.5rem 1.5rem;
+  }
+  nav {
+    padding: 0.75rem 1.5rem;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    justify-content: space-between;
+  }
+  .nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    justify-content: center;
+    width: 100%;
+  }
+  .nav-cta {
+    width: 100%;
+    justify-content: center;
+  }
+  section {
+    padding: 4rem 1.5rem;
+  }
+  .hero-desc {
+    max-width: 100%;
+  }
+  .hero-actions {
+    justify-content: flex-start;
+  }
+  .reloc-wrap {
+    grid-template-columns: 1fr;
+  }
+  .country-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .country-visa {
+    text-align: left;
+  }
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+  .skills-2col {
+    grid-template-columns: 1fr;
+  }
+  .tl-item {
+    grid-template-columns: 1fr;
+  }
+  .tl-line {
+    display: none;
+  }
+  .tl-date {
+    text-align: left;
+    margin-bottom: 0.75rem;
+  }
+  .contact-left h2 {
+    font-size: 1.8rem;
+  }
+  .contact-links {
+    gap: 0.8rem;
+  }
+  .c-link {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 640px) {
+  body {
+    font-size: 15px;
+  }
+  .topbar {
+    padding: 0.55rem 1rem;
+    font-size: 0.72rem;
+    letter-spacing: 0.06em;
+    line-height: 1.4;
+  }
+  nav {
+    padding: 0.7rem 1rem;
+  }
+  .nav-logo {
+    font-size: 1rem;
+  }
+  .nav-links {
+    gap: 0.6rem;
+  }
+  .nav-links a {
+    font-size: 0.8rem;
+  }
+  .nav-cta {
+    padding: 0.7rem 1rem;
+    font-size: 0.82rem;
+  }
+  .hero-left {
+    padding: 2.5rem 1rem 2rem 1rem;
+  }
+  .hero h1 {
+    font-size: clamp(2.4rem, 10vw, 4rem);
+  }
+  .hero-desc {
+    font-size: 0.98rem;
+  }
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .btn-main,
+  .btn-ghost {
+    width: 100%;
+    justify-content: center;
+  }
+  .hero-right {
+    padding: 1.5rem 1rem 1rem;
+  }
+  .visa-item {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .mini-profile {
+    padding: 1.25rem 1rem;
+  }
+  .mini-avatar {
+    width: 48px;
+    height: 48px;
+  }
+  .why-card {
+    padding: 1.6rem 1.3rem;
+  }
+  .reloc-wrap {
+    padding: 2rem;
+  }
+  .country-row {
+    padding: 1rem;
+  }
+  .impact-row {
+    gap: 1rem;
+  }
+  .imp-card {
+    padding: 1.25rem 1rem;
+  }
+  .tl-item {
+    gap: 0;
+    padding-bottom: 1.75rem;
+  }
+  .tl-company {
+    font-size: 1.1rem;
+  }
+  .skills-2col {
+    gap: 1.5rem;
+  }
+  .skill-group {
+    margin-bottom: 1.25rem;
+  }
+  .edu-card {
+    padding: 1.2rem 1rem;
+  }
+  .contact-left h2 {
+    font-size: 1.6rem;
+  }
+  .contact-right {
+    padding: 1.8rem;
+  }
+  .c-link {
+    padding: 0.85rem 1rem;
+    font-size: 0.85rem;
+  }
+  footer {
+    padding: 1.5rem 1rem;
+  }
 }
