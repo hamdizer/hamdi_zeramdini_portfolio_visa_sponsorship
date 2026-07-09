@@ -12,6 +12,33 @@ export const personalInfo = {
     "Full Stack Developer with experience building scalable, responsive, and high-performance web applications across healthcare, real estate, SaaS, and training platforms. Generated measurable business value by lowering support response time by 40%, boosting user satisfaction by 30%, and strengthening booking accuracy by 35%. Proficient in React, TypeScript, Redux, Next.js, Node.js, Express.js, MongoDB, and modern frontend architecture.",
 };
 
+export type SkillGroup = {
+  category: string;
+  items: string[];
+};
+
+export type LanguageStat = {
+  name: string;
+  level: string;
+  dots: number;
+};
+
+export type EducationItem = {
+  school: string;
+  degree: string;
+  period: string;
+};
+
+export type ExperienceItem = {
+  company: string;
+  role: string;
+  location: string;
+  period: string;
+  summary: string;
+  highlights: string[];
+  stack: string[];
+};
+
 export const skills = [
   {
     category: "Frontend",
@@ -32,7 +59,7 @@ export const skills = [
     category: "Backend",
     items: ["Node.js", "Express.js", "NestJS", "GraphQL", "REST API", "Java"],
   },
-  { category: "Data", items: ["MongoDB", "MySQL"] },
+  { category: "Data", items: ["MongoDB", "MySQL", "PostgreSQL"] },
   { category: "Tooling", items: ["Git", "Docker", "Cypress"] },
 ];
 

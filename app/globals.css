@@ -76,7 +76,7 @@ nav {
 
 /* ── HERO ── */
 .hero {
-  display: grid; grid-template-columns: 1fr 360px;
+  display: grid; grid-template-columns: minmax(0, 1fr) 420px;
   gap: 0; min-height: 88vh;
   border-bottom: 1px solid var(--rule);
 }
@@ -202,7 +202,7 @@ section { padding: 5.5rem 3.5rem; border-bottom: 1px solid var(--rule); }
 }
 .sec-sub {
   font-size: 1rem; color: var(--ink2);
-  max-width: 560px; line-height: 1.8; font-weight: 300;
+  line-height: 1.8; font-weight: 300;
   margin-bottom: 3rem;
 }
 
@@ -296,6 +296,69 @@ section { padding: 5.5rem 3.5rem; border-bottom: 1px solid var(--rule); }
 }
 .imp-label { font-size: 0.78rem; color: var(--ink2); line-height: 1.4; font-weight: 300; }
 
+.skill-group-grid,
+.language-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+.skill-group-grid {
+  margin-bottom: 2.5rem;
+}
+.skill-card,
+.language-card {
+  border: 1px solid var(--rule);
+  background: var(--bg);
+  border-radius: 10px;
+  padding: 1.6rem;
+}
+.skill-card-title,
+.language-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+.language-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.85rem;
+}
+.language-level {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  color: var(--ink3);
+}
+.language-bars {
+  display: flex;
+  gap: 0.35rem;
+}
+.language-dot {
+  flex: 1;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--rule);
+}
+.language-dot.active {
+  background: var(--accent);
+}
+.stack-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 1rem;
+}
+.stack-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  color: var(--ink);
+  background: var(--accent-pale);
+}
+
 /* ── EXPERIENCE ── */
 .timeline { display: flex; flex-direction: column; gap: 0; }
 .tl-item {
@@ -347,7 +410,6 @@ section { padding: 5.5rem 3.5rem; border-bottom: 1px solid var(--rule); }
 .tl-list li b { color: var(--accent); font-weight: 700; }
 
 /* ── SKILLS ── */
-.skills-2col { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; }
 .skill-group { margin-bottom: 1.5rem; }
 .skill-group-label {
   font-family: 'JetBrains Mono', monospace;
