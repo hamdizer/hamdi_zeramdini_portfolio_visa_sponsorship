@@ -39,6 +39,17 @@ export type ExperienceItem = {
   stack: string[];
 };
 
+export type ProjectTypes = {
+  id: number;
+  title: string;
+  description: string;
+  technologies: string[];
+  imageUrl?: string;
+  projectLink?: string;
+  githubLink?: string;
+  status: string;
+};
+
 export const skills = [
   {
     category: "Frontend",
@@ -188,47 +199,80 @@ export const experience = [
   },
 ];
 
-// Real, publicly listed repositories from https://github.com/hamdizer
-export const projects = [
+export const projects: ProjectTypes[] = [
   {
-    title: "React E-commerce Product",
+    id: 1,
+    title: "Personality Quiz App",
     description:
-      "A product-catalog e-commerce interface built with React and TypeScript, covering listing, filtering, and detail views for a storefront experience.",
-    stack: ["React", "TypeScript"],
-    github: "https://github.com/hamdizer/react_ecommerce_product",
-    status: "Featured",
+      "An interactive personality quiz web app built to guide users through questions and show instant results. The project is available live on Vercel and its source code is hosted on GitHub.",
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "React",
+      "Tailwind CSS",
+      "NestJS",
+      "Prisma",
+      "PostgreSQL",
+    ],
+    imageUrl: "/assets/images/personality_quiz_app.png",
+    projectLink: "https://personality-quiz-app-kappa.vercel.app/",
+    githubLink: "https://github.com/hamdizer/personality-quiz-app",
+    status: "recent",
   },
   {
-    title: "Article Management (MERN)",
+    id: 2,
+    title: "Chatbot LLM Integration",
     description:
-      "A full MERN-stack application for creating, managing, and organizing articles, covering CRUD flows across a MongoDB, Express, React, and Node pipeline.",
-    stack: ["MongoDB", "Express.js", "React", "Node.js"],
-    github: "https://github.com/hamdizer/Article_Management_Mern",
-    status: "Featured",
+      "A conversational AI experience that integrates an LLM-powered chatbot into a modern web interface for interactive user support and engagement.",
+    technologies: ["Next.js", "TypeScript", "React", "Tailwind CSS", "OpenAI"],
+    imageUrl: "/assets/images/chatbot.png",
+    projectLink: "https://chatbot-llm-intgration.vercel.app/",
+    githubLink: "https://github.com/hamdizer/Chatbot-LLM_intgration",
+    status: "recent",
   },
   {
-    title: "React UI",
+    id: 3,
+    title: "Flight Search Engine",
     description:
-      "A collection of reusable React UI components and patterns, built as a foundation for faster interface development across projects.",
-    stack: ["React", "JavaScript"],
-    github: "https://github.com/hamdizer/React-ui",
-    status: "Library",
+      "A flight search experience designed to help users quickly find and compare available travel options with a polished, responsive interface.",
+    technologies: ["Next.js", "TypeScript", "React", "Tailwind CSS"],
+    imageUrl: "/assets/images/flight_search_app.png",
+    projectLink: "https://flight-search-engine-tau.vercel.app/",
+    githubLink: "https://github.com/hamdizer/flight-search-engine",
+    status: "recent",
   },
   {
-    title: "React Generic Form",
+    id: 4,
+    title: "Healthcare Dashboard",
     description:
-      "A configurable, schema-driven form component for React that generates form fields, validation, and layout from a single config object.",
-    stack: ["React", "JavaScript"],
-    github: "https://github.com/hamdizer/react_generic_form",
-    status: "Library",
+      "A healthcare dashboard project focused on presenting key data and insights in a clean, user-friendly interface for monitoring and decision-making.",
+    technologies: ["Next.js", "TypeScript", "React", "Tailwind CSS"],
+    projectLink: "https://healthcare-dashbord.vercel.app/",
+    imageUrl: "/assets/images/healthcare_dashboard.png",
+    githubLink: "https://github.com/hamdizer/healthcare-dashbord",
+    status: "recent",
   },
   {
-    title: "React Journey Planning",
+    id: 5,
+    title: "Calculator App",
     description:
-      "A journey/trip planning interface built with React, exploring route and itinerary organization on the frontend.",
-    stack: ["React", "JavaScript"],
-    github: "https://github.com/hamdizer/react_journey_planning",
-    status: "Experiment",
+      "A simple and responsive calculator app built as a polished frontend project with a clean interface and quick interaction flow.",
+    technologies: ["Next.js", "TypeScript", "React", "CSS"],
+        imageUrl: "/assets/images/Calculator.png",
+    projectLink: "https://calculator-indol-delta-96.vercel.app/",
+    githubLink: "https://github.com/hamdizer/calculator",
+    status: "recent",
+  },
+  {
+    id: 6,
+    title: "EDL Frontend",
+    description:
+      "A frontend interface project focused on delivering a clean, user-friendly experience for the EDL platform.",
+    technologies: ["Next.js", "TypeScript", "React", "Tailwind CSS"],
+    imageUrl: "/assets/images/EDL.png",
+    projectLink: "https://edl-frontend-55dv-qd1cvdlho-hamdi-zeramdinis-projects.vercel.app/",
+    githubLink: "https://github.com/hamdizer/edl-frontend",
+    status: "recent",
   },
 ];
 

@@ -11,13 +11,15 @@ import SkillsGrid from "@/components/SkillsGrid";
 import Languages from "@/components/Languages";
 import Education from "@/components/Education";
 import ContactSection from "@/components/ContactSection";
-import { personalInfo, skills, languages, experience, education } from "@/data/data";
+import ProjectsSection from "@/components/ProjectsSection";
+import { personalInfo, skills, languages, experience, education, projects } from "@/data/data";
 
 const navLinks = [
   { label: "Why Sponsor", href: "#sponsorship" },
   { label: "Relocation", href: "#relocation" },
   { label: "Impact", href: "#impact" },
   { label: "Experience", href: "#experience" },
+  { label: "Projects", href: "#projects" },
   { label: "Skills", href: "#skills" },
   { label: "Languages", href: "#languages" },
   { label: "Education", href: "#education" },
@@ -279,6 +281,18 @@ export default function Home() {
         subtitle="3+ years across 5 companies, 3 industries, and clients across 3 continents."
       >
         <Timeline items={experience} />
+      </Section>
+
+      <Section
+        id="projects"
+        tag="Shipped products"
+        title="Featured projects"
+        subtitle="Live applications I've built, shipped, and deployed."
+        bg="var(--bg2)"
+      >
+        <Reveal>
+          <ProjectsSection projects={projects} />
+        </Reveal>
       </Section>
 
       <Section
